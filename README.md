@@ -25,3 +25,5 @@ When the stream pipeline executes, it tracks and maps sentiment trends dynamical
    ```bash
    git clone [https://github.com/YOUR_GITHUB_USERNAME/Brand-Sentiment-Pipeline.git](https://github.com/YOUR_GITHUB_USERNAME/Brand-Sentiment-Pipeline.git)
    cd Brand-Sentiment-Pipeline
+
+## 🔗 Deployed Live App: [View Live Analytics Dashboard](https://brand-sentiment-pipeline-adzjldp7k6w4qhb32h4s94.streamlit.app/)
